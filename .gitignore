@@ -1,0 +1,5 @@
+*.class
+resultados/
+salida/
+.DS_Store
+Thumbs.db
